@@ -142,7 +142,7 @@ BIDU,Baidu Inc,Communication Services,Internet Content & Information,17477972092
 BIIB,Biogen Inc,Healthcare,Drug Manufacturers - General,39036608604,240.48,39.3,215.84,2026-11-28T11:18:51+00:00
 BILL,Bill Com Holdings Inc,Technology,Software - Application,6148122764,50.23,,44.65,2026-11-28T11:18:51+00:00
 BIO,Bio-Rad Laboratories Inc,Healthcare,Medical Devices,7859306593,370.76,45.04,334.32,2026-11-28T11:18:51+00:00
-BIP,Brookfield Infrastructure Partners LP,Utilities,Utilities - Diversified,16732802000,34.28,,,
+BIP,Brookfield Infrastructure Partners LP,Utilities,Utilities - Diversified,16732802000,38.08,,37.80,2026-11-30T12:50:15+00:00
 BJ,BJs Wholesale Club Holdings Inc,Consumer Defensive,Discount Stores,12695920920,102.50,19.67,95.35,2026-11-28T11:18:51+00:00
 BKNG,Booking Holdings Inc,Consumer Cyclical,Travel Services,116533901947,157.97,18.26,172.85,2026-11-28T11:18:51+00:00
 BKR,Baker Hughes Co,Energy,Oil & Gas Equipment & Services,47122235992,52.93,18.66,58.46,2026-11-28T11:18:51+00:00
@@ -238,7 +238,7 @@ CMS,CMS Energy Corporation,Utilities,Utilities - Regulated Electric,22514829557,
 CNC,Centene Corp,Healthcare,Healthcare Plans,32494990497,67.17,,64.29,2026-11-28T11:18:51+00:00
 CNH,CNH Industrial N.V.,Industrials,Farm & Heavy Construction Machinery,15323048022,12.08,52.36,11.36,2026-11-28T11:18:51+00:00
 CNI,Canadian National Railway Company,Industrials,Railroads,76140764553,122.63,21.99,121.01,2026-11-28T11:18:51+00:00
-CNM,Core & Main Inc,Industrials,Industrial Distribution,8161647000,42.29,17.55,45.99,2026-10-31T09:14:54+00:00
+CNM,Core & Main Inc,Industrials,Industrial Distribution,8233580047,42.92,17.55,45.19,2026-11-30T12:50:15+00:00
 CNP,CenterPoint Energy Inc,Utilities,Utilities - Regulated Electric,26467369801,39.46,21.93,40.80,2026-11-28T11:18:51+00:00
 CNQ,Canadian Natural Resources Ltd,Energy,Oil & Gas E&P,95179451225,49.71,11.94,47.01,2026-11-28T11:18:51+00:00
 COF,Capital One Financial Corporation,Financial Services,Credit Services,113451776557,196.49,11.02,199.09,2026-11-28T11:18:51+00:00
@@ -498,7 +498,7 @@ HST,Host Hotels & Resorts Inc,Real Estate,Reit - Hotel & Motel,12280643000,24.06
 HSY,Hershey Co,Consumer Defensive,Confectioners,38139826000,167.85,,174.81,2026-11-28T11:18:51+00:00
 HTFL,"Heartflow, Inc. Common Stock",Healthcare,Health Information Services,4143358233,51.62,,39.58,2026-11-28T11:18:51+00:00
 HTHT,Huazhu Group Ltd,Consumer Cyclical,Lodging,14183500000,46.88,,44.75,2026-11-28T11:18:51+00:00
-HUBB,Hubbell Inc,Industrials,Electrical Equipment & Parts,22928241000,449.56,,472.69,2026-11-28T11:18:51+00:00
+HUBB,Hubbell Inc,Industrials,Electrical Equipment & Parts,22928241000,447.99,,471.04,2026-11-30T12:50:15+00:00
 HUBS,HubSpot Inc,Technology,Software - Application,19355234000,221.95,,218.63,2026-11-28T11:18:51+00:00
 HUM,Humana Inc,Healthcare,Healthcare Plans,29559513000,409.58,,373.75,2026-11-28T11:18:51+00:00
 HUT,Hut 8 Corp. Common Stock,Financial Services,Capital Markets,6466167027,71.34,,90.77,2026-11-28T11:18:51+00:00
@@ -566,7 +566,7 @@ KHC,Kraft Heinz Co,Consumer Defensive,Packaged Foods,30195053000,24.04,,24.00,20
 KIM,Kimco Realty Corporation,Real Estate,Reit - Retail,13990852000,23.81,,24.02,2026-11-28T11:18:51+00:00
 KKR,KKR & Co LP,Financial Services,Asset Management,113249518000,93.38,,97.63,2026-11-28T11:18:51+00:00
 KLAC,KLA-Tencor Corporation,Technology,Semiconductor Equipment & Materials,154791215000,166.13,,189.99,2026-11-28T11:18:51+00:00
-KLAR,Klarna Group plc,Technology,Software - Infrastructure,13865023000,15.22,,15.82,2026-10-10T09:21:58+00:00
+KLAR,Klarna Group plc,Technology,Software - Infrastructure,13865023000,13.23,,15.68,2026-11-30T12:50:15+00:00
 KMB,Kimberly-Clark Corporation,Consumer Defensive,Household & Personal Products,36212392000,104.23,,103.37,2026-11-28T11:18:51+00:00
 KMI,Kinder Morgan Inc,Energy,Oil & Gas Midstream,60780450000,31.87,,31.62,2026-11-28T11:18:51+00:00
 KMX,CarMax Inc,Consumer Cyclical,Auto & Truck Dealerships,7440393773,53.62,38.09,52.53,2026-11-28T11:18:51+00:00
@@ -1090,7 +1090,7 @@ XPO,XPO Logistics Inc,Industrials,Trucking,16729281000,182.76,,197.18,2026-11-28
 XYL,Xylem Inc,Industrials,Specialty Industrial Machinery,34248792000,99.75,,108.79,2026-11-28T11:18:51+00:00
 XYZ,"Block, Inc",Technology,Software - Infrastructure,40720212000,77.75,,76.89,2026-11-28T11:18:51+00:00
 YUM,Yum! Brands Inc,Consumer Cyclical,Restaurants,42539192000,150.55,,150.57,2026-11-28T11:18:51+00:00
-YUMC,Yum China Holdings Inc,Consumer Cyclical,Restaurants,17239011000,45.05,,46.56,2026-09-19T07:47:32+00:00
+YUMC,Yum China Holdings Inc,Consumer Cyclical,Restaurants,17239011000,45.60,,44.87,2026-11-30T12:50:15+00:00
 Z,Zillow Group Inc Class C,Communication Services,Internet Content & Information,18003724000,29.66,,33.24,2026-11-28T11:18:51+00:00
 ZBH,Zimmer Biomet Holdings Inc,Healthcare,Medical Devices,19326665000,97.45,,92.86,2026-11-28T11:18:51+00:00
 ZBRA,Zebra Technologies Corporation,Technology,Communication Equipment,12804376000,355.97,,308.78,2026-11-28T11:18:51+00:00
