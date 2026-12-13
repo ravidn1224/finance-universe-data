@@ -44,7 +44,6 @@ AKAM,Akamai Technologies Inc,Technology,Software - Infrastructure,15712579873,94
 ALAB,"Astera Labs, Inc.",Technology,Semiconductors,32453840221,249.65,149.38,301.25,2026-12-12T17:41:07+00:00
 ALB,Albemarle Corp,Basic Materials,Specialty Chemicals,9276373122,91.60,410.78,122.62,2026-12-12T17:41:07+00:00
 ALC,Alcon AG,Healthcare,Medical Instruments & Supplies,35645914967,71.49,49.65,69.25,2026-12-12T17:41:07+00:00
-ALGM,,,,,,,,
 ALGN,Align Technology Inc,Healthcare,Medical Instruments & Supplies,10487635547,155.27,26.65,162.71,2026-12-12T17:41:07+00:00
 ALK,Alaska Air Group Inc,Industrials,Airlines,4362561287,37.19,,42.11,2026-12-12T17:41:07+00:00
 ALL,The Allstate Corporation,Financial Services,Insurance - Property & Casualty,63477470622,254.53,5.0,244.58,2026-12-12T17:41:07+00:00
@@ -179,6 +178,7 @@ BWA,BorgWarner Inc,Consumer Cyclical,Auto Parts,9973524269,53.37,32.2,61.68,2026
 BWXT,BWX Technologies Inc,Industrials,Aerospace & Defense,11530628560,128.28,35.93,159.20,2026-12-12T17:41:07+00:00
 BX,Blackstone Group Inc,Financial Services,Asset Management,85008281250,116.27,26.64,121.74,2026-12-12T17:41:07+00:00
 BXP,"BXP, Inc.",Real Estate,Reit - Office,10061899313,62.02,33.48,63.77,2026-12-12T17:41:07+00:00
+BZ,Kanzhun Ltd ADR,Communication Services,Internet Content & Information,6323341590,15.64,9.88,14.40,2026-10-31T09:14:54+00:00
 C,Citigroup Inc.,Financial Services,Banks - Diversified,180626416672,120.47,14.22,128.76,2026-12-12T17:41:07+00:00
 CACI,CACI International Inc,Technology,Information Technology Services,15975801380,641.17,25.51,579.58,2026-12-12T17:41:07+00:00
 CAG,"Conagra Brands, Inc.",Consumer Defensive,Packaged Foods,6546783026,14.37,,14.24,2026-12-12T17:41:07+00:00
@@ -280,7 +280,6 @@ CTSH,Cognizant Technology Solutions Corp Class A,Technology,Information Technolo
 CTVA,Corteva Inc,Basic Materials,Agricultural Inputs,5170769000,10.69,47.69,11.65,2026-12-12T17:41:07+00:00
 CUBE,CubeSmart,Real Estate,Reit - Industrial,9862095428,42.31,25.73,40.50,2026-12-12T17:41:07+00:00
 CVE,Cenovus Energy Inc,Energy,Oil & Gas Integrated,47249558448,29.77,12.15,29.45,2026-12-12T17:41:07+00:00
-CVI,,,,,,,,
 CVLT,,,,,,,,
 CVNA,Carvana Co,Consumer Cyclical,Auto & Truck Dealerships,56131851399,67.51,31.99,67.93,2026-12-12T17:41:07+00:00
 CVS,CVS Health Corp,Healthcare,Healthcare Plans,102522239884,86.55,23.55,93.14,2026-12-12T17:41:07+00:00
@@ -313,6 +312,7 @@ DKNG,DraftKings Inc,Consumer Cyclical,Gambling,8211349615,19.06,,22.79,2026-12-1
 DKS,Dick’s Sporting Goods Inc,Consumer Cyclical,Specialty Retail,10018619234,141.11,14.81,172.82,2026-12-12T17:41:07+00:00
 DLR,Digital Realty Trust Inc,Real Estate,Reit - Specialty,60342985086,174.60,86.13,181.74,2026-12-12T17:41:07+00:00
 DLTR,Dollar Tree Inc,Consumer Defensive,Discount Stores,27746725316,134.61,14.23,123.46,2026-12-12T17:41:07+00:00
+DNTH,,,,,,,,
 DOC,Healthpeak Properties Inc,Real Estate,Reit - Healthcare Facilities,13818121711,19.53,57.51,20.06,2026-12-12T17:41:07+00:00
 DOCN,DigitalOcean Holdings Inc,Technology,Software - Infrastructure,8702096051,93.23,59.4,123.51,2026-12-12T17:41:07+00:00
 DOCU,DocuSign Inc,Technology,Software - Application,15314750336,78.70,40.84,63.04,2026-12-12T17:41:07+00:00
@@ -461,7 +461,6 @@ GOOGL,Alphabet Inc Class A,Communication Services,Internet Content & Information
 GPC,Genuine Parts Co,Consumer Cyclical,Auto Parts,16806513105,123.78,508.96,120.09,2026-12-12T17:41:07+00:00
 GPN,Global Payments Inc,Industrials,Specialty Business Services,22963549717,88.96,37.86,82.51,2026-12-12T17:41:07+00:00
 GRAB,Grab Holdings Ltd,Technology,Software - Application,11086112278,2.98,28,3.31,2026-12-12T17:41:07+00:00
-GRAL,"GRAIL, LLC",Healthcare,Diagnostics & Research,4488059926,123.71,,90.99,2026-12-12T17:41:07+00:00
 GRMN,Garmin Ltd,Technology,Scientific & Technical Instruments,53127146559,281.56,28.99,267.56,2026-12-12T17:41:07+00:00
 GS,Goldman Sachs Group Inc,Financial Services,Capital Markets,230761761160,866.26,13.93,963.25,2026-12-12T17:41:07+00:00
 GSK,GlaxoSmithKline PLC ADR,Healthcare,Drug Manufacturers - General,100736731754,49.34,15.07,49.98,2026-12-12T17:41:07+00:00
@@ -511,7 +510,7 @@ IBKR,Interactive Brokers Group Inc,Financial Services,Capital Markets,1105299290
 IBM,International Business Machines,Technology,Information Technology Services,288440582000,244.54,,243.66,2026-12-11T19:00:27+00:00
 IBN,ICICI Bank Limited,Financial Services,Banks - Regional,111625380000,32.52,,29.75,2026-12-11T19:00:27+00:00
 IBP,,,,,,,,
-IBRX,Immunitybio Inc,Healthcare,Biotechnology,4737466698,7.51,,7.75,2026-12-12T17:41:07+00:00
+ICE,Intercontinental Exchange Inc,Financial Services,Financial Data & Stock Exchanges,90042155000,165.69,,153.62,2026-12-05T11:29:01+00:00
 ICLR,ICON PLC,Healthcare,Diagnostics & Research,14387844000,191.61,,168.86,2026-12-12T17:41:07+00:00
 IDXX,IDEXX Laboratories Inc,Healthcare,Diagnostics & Research,60233937000,634.54,,577.63,2026-12-12T17:41:07+00:00
 IESC,IES Holdings Inc,Industrials,Engineering & Construction,7007792406,213.94,30.68,296.57,2026-12-12T17:41:07+00:00
@@ -520,6 +519,7 @@ IFF,International Flavors & Fragrances Inc,Basic Materials,Specialty Chemicals,1
 ILMN,Illumina Inc,Healthcare,Diagnostics & Research,20203864000,236.43,,207.23,2026-12-12T17:41:07+00:00
 INCY,Incyte Corporation,Healthcare,Biotechnology,20507869000,117.18,,115.52,2026-12-12T17:41:07+00:00
 INFY,Infosys Ltd ADR,Technology,Information Technology Services,73449816000,12.24,,11.82,2026-12-11T19:00:27+00:00
+ING,ING Group NV ADR,Financial Services,Banks - Diversified,75392328000,25.09,,,
 INGM,,,,,,,,
 INIO,INNIO N.V. Ordinary Shares,Industrials,Specialty Industrial Machinery,9839999914,15.66,705,,2026-12-12T17:41:07+00:00
 INSM,Insmed Inc,Healthcare,Biotechnology,44311831000,125.05,,116.90,2026-12-11T19:00:27+00:00
@@ -529,7 +529,6 @@ INVH,Invitation Homes Inc,Real Estate,Reit - Residential,17287182000,26.98,,28.1
 IONQ,IONQ Inc,Technology,Computer Hardware,16084294000,31.18,,41.64,2026-12-11T19:00:27+00:00
 IONS,Ionis Pharmaceuticals Inc,Healthcare,Biotechnology,13400143000,36.24,,54.23,2026-12-12T17:41:07+00:00
 IOT,Samsara Inc,Technology,Software - Infrastructure,21815325000,41.39,,37.88,2026-12-12T17:41:07+00:00
-IOVA,Iovance Biotherapeutics Inc,Healthcare,Biotechnology,2944311500,10.05,,7.42,2026-12-12T17:41:07+00:00
 IP,International Paper,Consumer Cyclical,Packaging & Containers,20846952000,32.68,,34.86,2026-12-12T17:41:07+00:00
 IQV,IQVIA Holdings Inc,Healthcare,Diagnostics & Research,39170703000,263.62,,234.22,2026-12-12T17:41:07+00:00
 IR,Ingersoll Rand Inc,Industrials,Specialty Industrial Machinery,31931333000,81.65,,78.91,2026-12-12T17:41:07+00:00
@@ -585,6 +584,7 @@ KTOS,Kratos Defense & Security Solutions,Industrials,Aerospace & Defense,1284877
 KVYO,"Klaviyo, Inc.",Technology,Software - Application,2799623508,20.72,545.33,17.93,2026-12-12T17:41:07+00:00
 KYMR,,,,,,,,
 L,Loews Corp,Financial Services,Insurance - Property & Casualty,22375086000,109.70,,110.09,2026-12-12T17:41:07+00:00
+LAES,,,,,,,,
 LAMR,Lamar Advertising Company,Real Estate,Reit - Specialty,13408934000,154.33,,152.07,2026-12-12T17:41:07+00:00
 LDOS,Leidos Holdings Inc,Technology,Information Technology Services,24517622000,131.08,,125.38,2026-12-12T17:41:07+00:00
 LECO,Lincoln Electric Holdings Inc,Industrials,Tools & Accessories,13213244000,267.95,,265.71,2026-12-12T17:41:07+00:00
@@ -595,6 +595,7 @@ LH,Laboratory Corporation of America Holdings,Healthcare,Diagnostics & Research,
 LHX,L3Harris Technologies Inc,Industrials,Aerospace & Defense,52141449000,256.83,,272.57,2026-12-12T17:41:07+00:00
 LII,Lennox International Inc,Industrials,Building Products & Equipment,17522448000,353.67,,427.52,2026-12-12T17:41:07+00:00
 LIN,Linde plc Ordinary Shares,Basic Materials,Specialty Chemicals,192402964000,508.72,,499.50,2026-12-12T17:41:07+00:00
+LIND,,,,,,,,
 LITE,Lumentum Holdings Inc,Technology,Communication Equipment,23057938000,720.33,,819.18,2026-12-12T17:41:07+00:00
 LLY,Eli Lilly and Company,Healthcare,Drug Manufacturers - General,964112351000,1332.25,,1208.58,2026-12-12T17:41:07+00:00
 LMT,Lockheed Martin Corporation,Industrials,Aerospace & Defense,106894303000,579.28,,548.34,2026-12-12T17:41:07+00:00
@@ -639,6 +640,7 @@ MEDP,Medpace Holdings Inc,Healthcare,Diagnostics & Research,16688547000,635.54,,
 MELI,MercadoLibre Inc.,Consumer Cyclical,Internet Retail,105033810000,1625.11,,1725.72,2026-12-12T17:41:07+00:00
 MET,MetLife Inc,Financial Services,Insurance - Life,50914394000,99.28,,93.39,2026-12-12T17:41:07+00:00
 META,Meta Platforms Inc.,Communication Services,Internet Content & Information,1633175863000,654.50,,627.35,2026-12-12T17:41:07+00:00
+MFC,Manulife Financial Corp,Financial Services,Insurance - Life,59328381000,43.54,,39.64,2026-10-03T08:51:51+00:00
 MGM,MGM Resorts International,Consumer Cyclical,Resorts & Casinos,8367982758,31.54,19.75,39.22,2026-12-12T17:41:07+00:00
 MHK,Mohawk Industries Inc,Consumer Cyclical,"Furnishings, Fixtures & Appliances",9586282049,137.62,17.16,124.62,2026-12-12T17:41:07+00:00
 MKC,McCormick & Company Incorporated,Consumer Defensive,Packaged Foods,18109991000,47.23,,48.87,2026-12-12T17:41:07+00:00
@@ -649,7 +651,6 @@ MLI,Mueller Industries Inc,Industrials,Metal Fabrication,12197068000,55.48,,60.8
 MLM,Martin Marietta Materials Inc,Basic Materials,Building Materials,37585826000,517.32,,537.76,2026-12-12T17:41:07+00:00
 MMED,,,,,,,,
 MMM,3M Company,Industrials,Conglomerates,91638940000,178.21,,168.60,2026-12-12T17:41:07+00:00
-MNDY,Monday.Com Ltd,Technology,Software - Application,2680600675,83.53,40.72,83.43,2026-12-12T17:41:07+00:00
 MNST,Monster Beverage Corp,Consumer Defensive,Beverages - Non-Alcoholic,73266815000,44.84,,45.50,2026-12-12T17:41:07+00:00
 MO,Altria Group,Consumer Defensive,Tobacco,99130360000,75.21,,71.03,2026-12-12T17:41:07+00:00
 MOD,Modine Manufacturing Company,Consumer Cyclical,Auto Parts,13437589000,149.44,67.72,202.76,2026-12-12T17:41:07+00:00
@@ -681,6 +682,7 @@ MTZ,MasTec Inc,Industrials,Engineering & Construction,16876833000,182.81,,272.43
 MU,Micron Technology Inc,Technology,Semiconductors,266122707000,818.97,,907.10,2026-12-12T17:41:07+00:00
 MUSA,Murphy USA Inc,Consumer Cyclical,Specialty Retail,8978225163,518.88,16.14,542.96,2026-12-12T17:41:07+00:00
 MXL,MaxLinear Inc,Technology,Semiconductors,3954214662,63.48,,75.46,2026-12-12T17:41:07+00:00
+NAVN,"Navan, Inc. Class A Common Stock",Technology,Software - Application,6614123535,24.70,,21.79,2026-10-24T07:53:23+00:00
 NBIS,Nebius Group N.V.,Communication Services,Internet Content & Information,23888951000,144.38,,196.28,2026-12-12T17:41:07+00:00
 NBIX,Neurocrine Biosciences Inc,Healthcare,Drug Manufacturers - Specialty & Generic,15171219000,155.38,,158.70,2026-12-12T17:41:07+00:00
 NCLH,Norwegian Cruise Line Holdings Ltd,Consumer Cyclical,Travel Services,8404053000,17.01,,17.53,2026-12-11T19:00:27+00:00
@@ -732,7 +734,6 @@ OKLO,Oklo Inc.,Utilities,Utilities - Independent Power Producers,14277857000,25.
 OKTA,Okta Inc,Technology,Software - Infrastructure,14161046000,203.62,,162.20,2026-12-12T17:41:07+00:00
 OLLI,Ollie's Bargain Outlet Hldg,Consumer Defensive,Discount Stores,5836840647,91.88,17.23,81.06,2026-12-12T17:41:07+00:00
 OMC,Omnicom Group Inc,Communication Services,Advertising Agencies,22727834000,84.85,,80.35,2026-12-12T17:41:07+00:00
-OMH,,,,,,,,
 ON,ON Semiconductor Corporation,Technology,Semiconductors,20546853000,71.26,,85.58,2026-12-11T19:00:27+00:00
 ONB,Old National Bancorp,Financial Services,Banks - Regional,8156392283,24.25,11.28,24.86,2026-12-12T17:41:07+00:00
 ONC,"BeiGene, Ltd.",Healthcare,Biotechnology,37691199000,395.43,,346.58,2026-12-12T17:41:07+00:00
@@ -746,7 +747,6 @@ ORLY,O’Reilly Automotive Inc,Consumer Cyclical,Auto Parts,86041485000,90.34,,8
 OSCR,Oscar Health Inc,Healthcare,Healthcare Plans,6557786495,30.02,25.95,29.27,2026-12-12T17:41:07+00:00
 OSK,,,,,,,,
 OTIS,Otis Worldwide Corp,Industrials,Specialty Industrial Machinery,34871423000,74.16,,71.77,2026-12-12T17:41:07+00:00
-OUST,"Ouster, Inc. Common Stock",Technology,Electronic Components,2007598091,32.39,,37.52,2026-12-12T17:41:07+00:00
 OVV,Ovintiv Inc,Energy,Oil & Gas E&P,10528249000,64.38,,61.00,2026-12-12T17:41:07+00:00
 OWL,Blue Owl Capital Inc,Financial Services,Asset Management,23448199000,9.35,,9.67,2026-12-11T19:00:27+00:00
 OXY,Occidental Petroleum Corporation,Energy,Oil & Gas E&P,41378836000,57.77,,56.67,2026-12-11T19:00:27+00:00
@@ -799,6 +799,7 @@ PRU,Prudential Financial Inc,Financial Services,Insurance - Life,38097822000,116
 PSA,Public Storage,Real Estate,Reit - Industrial,48171614000,318.89,,312.01,2026-12-12T17:41:07+00:00
 PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,55348859000,262.80,,226.64,2026-12-12T17:41:07+00:00
 PTC,PTC Inc,Technology,Software - Application,21015233000,194.09,,154.98,2026-12-12T17:41:07+00:00
+PTGX,Protagonist Therapeutics Inc,Healthcare,Biotechnology,8709697195,137.15,134.67,129.49,2026-11-28T11:18:51+00:00
 PURR,Hyperliquid Strategies Inc Common Stock,Financial Services,Capital Markets,1384866000,9.12,3.696,9.09,2026-12-12T17:41:07+00:00
 PWR,Quanta Services Inc,Industrials,Engineering & Construction,69320991000,618.60,,653.54,2026-12-12T17:41:07+00:00
 PYPL,PayPal Holdings Inc,Financial Services,Credit Services,59892675000,56.99,,52.80,2026-12-12T17:41:07+00:00
@@ -852,7 +853,6 @@ RRX,Regal Beloit Corporation,Industrials,Specialty Industrial Machinery,11341530
 RS,Reliance Steel & Aluminum Co,Basic Materials,Steel,14690429000,416.66,,399.11,2026-12-12T17:41:07+00:00
 RSG,Republic Services Inc,Industrials,Waste Management,67769561000,240.10,,222.19,2026-12-12T17:41:07+00:00
 RTX,Raytheon Technologies Corp,Industrials,Aerospace & Defense,234514432000,194.84,,194.81,2026-12-12T17:41:07+00:00
-RUN,,,,,,,,
 RVMD,Revolution Medicines Inc,Healthcare,Biotechnology,38338279273,184.60,,184.19,2026-12-12T17:41:07+00:00
 RVTY,Revvity Inc.,Healthcare,Diagnostics & Research,12119138000,154.77,,128.51,2026-12-11T19:00:27+00:00
 RXO,,,,,,,,
@@ -872,12 +872,10 @@ SCCO,Southern Copper Corporation,Basic Materials,Copper,110397686000,172.28,,180
 SCHW,Charles Schwab Corp,Financial Services,Capital Markets,168325300000,92.40,,97.01,2026-12-12T17:41:07+00:00
 SCI,Service Corporation International,Consumer Cyclical,Personal Services,11134605000,76.05,,77.64,2026-12-12T17:41:07+00:00
 SE,Sea Ltd,Consumer Cyclical,Internet Retail,82296685000,77.95,,94.29,2026-12-12T17:41:07+00:00
-SEDG,SolarEdge Technologies Inc,Technology,Solar,1173300801,26.75,,39.75,2026-12-12T17:41:07+00:00
 SEI,"Solaris Energy Infrastructure, Inc.",Energy,Oil & Gas Equipment & Services,4021676890,65.91,77.83,65.76,2026-12-12T17:41:07+00:00
 SF,Stifel Financial Corporation,Financial Services,Capital Markets,12465156000,68.55,,73.34,2026-12-12T17:41:07+00:00
 SFM,Sprouts Farmers Market LLC,Consumer Defensive,Grocery Stores,8190430000,56.19,,72.20,2026-12-12T17:41:07+00:00
 SGI,Somnigroup International Inc.,Consumer Cyclical,"Furnishings, Fixtures & Appliances",11660662000,62.99,,66.46,2026-12-12T17:41:07+00:00
-SGRY,,,,,,,,
 SHEL,Shell PLC ADR,Energy,Oil & Gas Integrated,210964382000,99.51,,91.00,2026-12-12T17:41:07+00:00
 SHOP,Shopify Inc,Technology,Software - Application,206524367000,154.23,,135.73,2026-12-12T17:41:07+00:00
 SHW,Sherwin-Williams Co,Basic Materials,Specialty Chemicals,85693366000,342.00,,332.47,2026-12-12T17:41:07+00:00
@@ -894,6 +892,7 @@ SLB,Schlumberger NV,Energy,Oil & Gas Equipment & Services,54139793000,49.41,,50.
 SLS,Sellas Life Sciences Group Inc,Healthcare,Biotechnology,3344225652,12.33,,11.52,2026-12-12T17:41:07+00:00
 SM,SM Energy Co,Energy,Oil & Gas E&P,6441086302,33.67,7.32,32.77,2026-12-12T17:41:07+00:00
 SMCI,Super Micro Computer Inc,Technology,Computer Hardware,20207473000,30.38,,33.16,2026-12-12T17:41:07+00:00
+SMDS,,,,,,,,
 SMMT,Summit Therapeutics PLC,Healthcare,Biotechnology,13318077000,17.00,,15.79,2026-12-12T17:41:07+00:00
 SMR,Nuscale Power Corp,Industrials,Specialty Industrial Machinery,5656870000,5.00,,8.15,2026-12-11T19:00:27+00:00
 SMTC,Semtech Corporation,Technology,Semiconductors,9724568915,127.71,99.73,140.34,2026-12-12T17:41:07+00:00
@@ -935,6 +934,7 @@ SWK,Stanley Black & Decker Inc,Industrials,Tools & Accessories,11077372000,102.9
 SWKS,Skyworks Solutions Inc,Technology,Semiconductors,9805431000,82.05,,75.06,2026-12-12T17:41:07+00:00
 SYF,Synchrony Financial,Financial Services,Credit Services,28782371000,71.18,,73.28,2026-12-12T17:41:07+00:00
 SYK,Stryker Corporation,Healthcare,Medical Devices,141948010000,306.55,,309.54,2026-12-12T17:41:07+00:00
+SYM,Symbotic Inc,Industrials,Specialty Industrial Machinery,49658216000,65.99,,,
 SYNA,,,,,,,,
 SYRE,Spyre Therapeutics Inc.,Healthcare,Biotechnology,8827981122,95.92,,92.00,2026-12-12T17:41:07+00:00
 SYY,Sysco Corporation,Consumer Defensive,Food Distribution,36489212000,79.81,,79.64,2026-12-12T17:41:07+00:00
@@ -1008,13 +1008,12 @@ UDR,UDR Inc,Real Estate,Reit - Residential,13711731000,35.51,,36.57,2026-12-12T1
 UHS,Universal Health Services Inc,Healthcare,Medical Care Facilities,15504295000,183.26,,168.98,2026-12-12T17:41:07+00:00
 UL,Unilever PLC ADR,Consumer Defensive,Household & Personal Products,149036499000,64.64,,61.70,2026-12-11T19:00:27+00:00
 ULTA,Ulta Beauty Inc,Consumer Cyclical,Specialty Retail,24218042000,624.88,,545.67,2026-12-12T17:41:07+00:00
+UMBF,,,,,,,,
 UMC,United Microelectronics,Technology,Semiconductors,18732474000,17.03,,19.85,2026-12-11T19:00:27+00:00
-UNF,Unifirst Corporation,Industrials,Specialty Business Services,2790026080,240.90,39.84,262.42,2026-12-12T17:41:07+00:00
 UNH,UnitedHealth Group Incorporated,Healthcare,Healthcare Plans,298718396000,380.23,,390.30,2026-12-12T17:41:07+00:00
 UNM,Unum Group,Financial Services,Insurance - Life,12938698000,84.48,,87.10,2026-12-12T17:41:07+00:00
 UNP,Union Pacific Corporation,Industrials,Railroads,137512485000,292.41,,283.95,2026-12-12T17:41:07+00:00
 UPS,United Parcel Service Inc,Industrials,Integrated Freight & Logistics,81266860000,105.41,,103.19,2026-12-12T17:41:07+00:00
-UPST,Upstart Holdings Inc,Financial Services,Credit Services,1604691348,20.76,47.63,26.53,2026-12-12T17:41:07+00:00
 URBN,Urban Outfitters Inc,Consumer Cyclical,Apparel Retail,6074150914,82.67,11.87,77.12,2026-12-12T17:41:07+00:00
 URI,United Rentals Inc,Industrials,Rental & Leasing Services,52449677000,1091.02,,1063.60,2026-12-12T17:41:07+00:00
 USAR,"USA Rare Earth, Inc.",Basic Materials,Other Industrial Metals & Mining,2395007383,8.95,,15.93,2026-12-12T17:41:07+00:00
@@ -1044,7 +1043,6 @@ VRSN,VeriSign Inc,Technology,Software - Infrastructure,23538031000,310.36,,291.5
 VRT,Vertiv Holdings Co,Industrials,Electrical Equipment & Parts,68717662000,205.94,,262.14,2026-12-12T17:41:07+00:00
 VRTX,Vertex Pharmaceuticals Inc,Healthcare,Biotechnology,111173550000,528.43,,502.99,2026-12-12T17:41:07+00:00
 VSAT,ViaSat Inc,Technology,Communication Equipment,8854955512,67.88,,71.63,2026-12-12T17:41:07+00:00
-VSH,Vishay Intertechnology Inc,Technology,Semiconductors,3322952705,27.42,162.55,36.35,2026-12-12T17:41:07+00:00
 VST,Vistra Energy Corp,Utilities,Utilities - Independent Power Producers,60602331000,137.48,,145.10,2026-12-12T17:41:07+00:00
 VSXY,Victoria's Secret & Co,Consumer Cyclical,Apparel Retail,6184102823,93.34,17.4,83.21,2026-12-12T17:41:07+00:00
 VTR,Ventas Inc,Real Estate,Reit - Healthcare Facilities,37874557000,86.60,,88.01,2026-12-12T17:41:07+00:00
