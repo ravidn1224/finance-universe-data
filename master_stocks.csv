@@ -7,7 +7,7 @@ AAON,AAON Inc,Industrials,Building Products & Equipment,7366440058,77.07,41.79,9
 AAPL,Apple Inc.,Technology,Consumer Electronics,4991355644321,345.48,38.5,325.46,2026-12-22T09:49:55+00:00
 ABBV,AbbVie Inc,Healthcare,Drug Manufacturers - General,507745703882,288.32,74.56,260.09,2026-12-22T09:49:55+00:00
 ABNB,Airbnb Inc,Consumer Cyclical,Travel Services,77688562327,177.75,37.86,163.19,2026-12-22T09:49:55+00:00
-ABT,Abbott Laboratories,Healthcare,Medical Devices,181569088718,105.43,33.21,100.88,2026-12-19T08:54:44+00:00
+ABT,Abbott Laboratories,Healthcare,Medical Devices,182641930931,105.57,33.21,101.00,2026-12-23T09:31:18+00:00
 ABVX,Abivax SA American Depositary Shares,Healthcare,Biotechnology,6634794240,83.34,,104.11,2026-12-22T09:49:55+00:00
 ACGL,Arch Capital Group Ltd.,Financial Services,Insurance - Diversified,34389058203,104.71,7.58,99.48,2026-12-22T09:49:55+00:00
 ACHR,Archer Aviation Inc,Industrials,Aerospace & Defense,2302380737,3.69,,4.88,2026-12-22T09:49:55+00:00
@@ -503,7 +503,7 @@ HSIC,,,,,,,,
 HST,Host Hotels & Resorts Inc,Real Estate,Reit - Hotel & Motel,12280643000,24.92,,23.56,2026-12-22T09:49:55+00:00
 HSY,Hershey Co,Consumer Defensive,Confectioners,38139826000,172.20,,174.00,2026-12-22T09:49:55+00:00
 HTHT,Huazhu Group Ltd,Consumer Cyclical,Lodging,14183500000,50.21,,45.38,2026-12-22T09:49:55+00:00
-HUBB,Hubbell Inc,Industrials,Electrical Equipment & Parts,22928241000,438.18,,464.13,2026-12-22T09:49:55+00:00
+HUBB,Hubbell Inc,Industrials,Electrical Equipment & Parts,22928241000,437.38,,463.97,2026-12-23T09:31:18+00:00
 HUBS,HubSpot Inc,Technology,Software - Application,19355234000,209.85,,214.69,2026-12-22T09:49:55+00:00
 HUM,Humana Inc,Healthcare,Healthcare Plans,29559513000,420.69,,391.09,2026-12-22T09:49:55+00:00
 HUT,Hut 8 Corp. Common Stock,Financial Services,Capital Markets,7496612342,60.60,,87.37,2026-12-22T09:49:55+00:00
@@ -878,7 +878,7 @@ SEI,"Solaris Energy Infrastructure, Inc.",Energy,Oil & Gas Equipment & Services,
 SF,Stifel Financial Corporation,Financial Services,Capital Markets,12465156000,67.77,,72.93,2026-12-22T09:49:55+00:00
 SFM,Sprouts Farmers Market LLC,Consumer Defensive,Grocery Stores,8190430000,54.09,,70.66,2026-12-22T09:49:55+00:00
 SGI,Somnigroup International Inc.,Consumer Cyclical,"Furnishings, Fixtures & Appliances",11660662000,62.63,,66.27,2026-12-22T09:49:55+00:00
-SHEL,Shell PLC ADR,Energy,Oil & Gas Integrated,210964382000,98.91,,91.34,2026-12-22T09:49:55+00:00
+SHEL,Shell PLC ADR,Energy,Oil & Gas Integrated,210964382000,98.85,,91.42,2026-12-23T09:31:18+00:00
 SHOP,Shopify Inc,Technology,Software - Application,206524367000,154.82,,138.46,2026-12-22T09:49:55+00:00
 SHW,Sherwin-Williams Co,Basic Materials,Specialty Chemicals,85693366000,344.40,,333.81,2026-12-22T09:49:55+00:00
 SIG,Signet Jewelers Ltd,Consumer Cyclical,Luxury Goods,3802982100,110.23,11.66,96.78,2026-12-22T09:49:55+00:00
